@@ -1,6 +1,5 @@
-# Lagu Rasmi Bisnes Kabinet — 3 Versi
+# Lagu Rasmi Yuza Dunia Kabinet — 3 Versi
 
-> Tukar `[Nama Bisnes]` kepada nama sebenar. Semua lirik asal. Bahasa: Melayu kasual yang mesra, sesuai untuk TikTok, Reels dan iklan radio.
 
 Cadangan penggunaan:
 - **Lagu 1** untuk jenama, video corak "kisah pelanggan" dan majlis serah kunci.
@@ -30,7 +29,7 @@ Rumah impian, tangan kita
 Kayu dan cinta disatukan
 Setiap pintu, setiap laci
 Ada kisah yang kau simpan
-Rumah impian, [Nama Bisnes]
+Rumah impian, Yuza Dunia Kabinet
 Dari lakaran jadi nyata
 Bila kau senyum di dapur baru
 Itulah bayaran yang paling bermakna
@@ -64,7 +63,7 @@ Kami bina, kau yang bahagia
 **Hook** (15 saat, sesuai TikTok)
 Kemas padu, siap tepat
 Ukur laser, takde lepas
-[Nama Bisnes] buat, kau tengok sendiri
+Yuza Dunia Kabinet buat, kau tengok sendiri
 Dapur baru, level lain, yeah!
 
 **Verse 1**
@@ -94,7 +93,7 @@ Rumah siap cantik, kau yang rasa puas
 **Outro** (spoken, perlahan)
 Kabinet bukan sekadar perabot
 Ia cara kau hidup setiap hari.
-[Nama Bisnes], kemas padu.
+Yuza Dunia Kabinet, kemas padu.
 
 ---
 
@@ -121,7 +120,7 @@ Seminggu dua, ruang terang!
 Jom tukar dapur! (Jom!)
 Kabinet baru, hati pun ceria! (Yeah!)
 Jom tukar dapur! (Jom!)
-[Nama Bisnes], harga berpatutan, kerja berkualiti!
+Yuza Dunia Kabinet, harga berpatutan, kerja berkualiti!
 Goyang sikit, tengok hasilnya
 Jiran semua mesti teruja
 Jom tukar dapur! (Jom!)
@@ -145,7 +144,7 @@ Dapur baru, semua suka!
 
 **Final Chorus** (key naik ke D major, semua instrumen masuk)
 Jom tukar dapur! (Jom!)
-[Nama Bisnes]! (Yeah!)
+Yuza Dunia Kabinet! (Yeah!)
 
 ---
 
